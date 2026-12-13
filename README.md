@@ -14,11 +14,11 @@
 **TinCan turns an Android phone or tablet into a self-contained AI engineering workbench.** It pairs a real on-device Alpine Linux sandbox and multi-server SSH with MCP tools, reusable skills, offline GGUF models, and zero-context-loss switching across cloud OAuth and bring-your-own-key providers — free, ad-free, and local-first.
 
 <p align="center">
-  <a href="https://github.com/radianceskills-dev/tincan-releases/releases/download/v2.23.10/TinCan-v2.apk"><img alt="Download TinCan APK" src="https://img.shields.io/badge/Download_APK-2.23.10-d3f58a?style=for-the-badge&logo=android&logoColor=17210c&labelColor=191c22" height="34"></a>
+  <a href="https://github.com/radianceskills-dev/tincan-releases/releases/download/v2.26.2/TinCan-v2.apk"><img alt="Download TinCan APK" src="https://img.shields.io/badge/Download_APK-2.26.2-d3f58a?style=for-the-badge&logo=android&logoColor=17210c&labelColor=191c22" height="34"></a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/radianceskills-dev/tincan-releases/releases/download/v2.23.10/TinCan-v2-Android-APK.zip">ZIP archive</a> ·
+  <a href="https://github.com/radianceskills-dev/tincan-releases/releases/download/v2.26.2/TinCan-v2-Android-APK.zip">ZIP archive</a> ·
   <a href="https://github.com/radianceskills-dev/tincan-releases/releases">All releases</a> ·
   <a href="https://tincan.rdskills-lab.com/">Website</a> ·
   <a href="https://tincan.rdskills-lab.com/experience/">Interactive tour</a>
@@ -28,16 +28,17 @@
 
 | Can label | |
 | :-- | :-- |
-| **Version** | 2.23.10 |
-| **Build** | 85 · `com.shunmin.tincan` |
-| **Net weight** | APK 60.0 MB · ZIP 57.4 MB |
+| **Version** | 2.26.2 |
+| **Build** | 93 · `com.shunmin.tincan` |
+| **Net weight** | APK 60.0 MB · ZIP 57.5 MB |
 | **Requires** | Android 7.0+ (API 24) · ARM64 (`arm64-v8a`) |
-| **Seal (SHA-256)** | `036cde9b…01f46c79` · full checksums below |
+| **Seal (SHA-256)** | `1e3934ca…8968560f` · full checksums below |
 
 ## What’s Inside
 
 | | |
 | :-- | :-- |
+| 🤖 **Subagents** | Delegate tasks to up to 3 concurrent background subagents with per-profile models, isolated context, attachment/image sharing, and `@skill` support. |
 | 🐧 **Sandbox & SSH** | On-device Alpine Linux with `/mnt/shared` storage access, plus multi-server SSH and durable background jobs (Conch) that survive disconnects. |
 | 🧠 **Models & routing** | Offline GGUF inference (llama.cpp) and seamless switching across ChatGPT/OpenAI, Antigravity, Puter, OpenRouter OAuth and custom BYOK keys — in the same thread, no context loss. |
 | 🔌 **MCP & skills** | Model Context Protocol servers (HTTP/SSE and stdio) and installable, pinnable `skills.sh` workflows. |
@@ -50,7 +51,7 @@
 
 <br>
 
-1. Download [`TinCan-v2.apk`](https://github.com/radianceskills-dev/tincan-releases/releases/download/v2.23.10/TinCan-v2.apk), or the [ZIP archive](https://github.com/radianceskills-dev/tincan-releases/releases/download/v2.23.10/TinCan-v2-Android-APK.zip) and extract `TinCan-v2.apk`.
+1. Download [`TinCan-v2.apk`](https://github.com/radianceskills-dev/tincan-releases/releases/download/v2.26.2/TinCan-v2.apk), or the [ZIP archive](https://github.com/radianceskills-dev/tincan-releases/releases/download/v2.26.2/TinCan-v2-Android-APK.zip) and extract `TinCan-v2.apk`.
 2. Tap the APK. If prompted, allow installs from your browser or file manager (**Install unknown apps**).
 3. Open TinCan and pick a provider: sign in with OAuth, paste a BYOK key, or load a local GGUF model.
 
@@ -63,13 +64,13 @@
 <br>
 
 ```text
-Version:  2.23.10 (versionCode 85)
+Version:  2.26.2 (versionCode 93)
 Package:  com.shunmin.tincan
-APK:      TinCan-v2.apk (59,987,465 bytes)
-SHA-256:  036cde9b53dcd1179b35126e525a55fbef37f41f601bdbb09b7cb8b401f46c79
+APK:      TinCan-v2.apk (60,044,789 bytes)
+SHA-256:  1e3934cad806853b51bb193b80c13bd78a33482c1a1294d46e64badd8968560f
 
-ZIP:      TinCan-v2-Android-APK.zip (57,445,319 bytes)
-SHA-256:  48f482c012789e18db3859703f62f75c118efecbaa87a503059bd09ff9f6d588
+ZIP:      TinCan-v2-Android-APK.zip (57,502,989 bytes)
+SHA-256:  c4c3582c4773bdaa299ccadb5b01acf89497c284031b4024f5e2c895ce2c936b
 ```
 
 ```sh
@@ -87,6 +88,7 @@ sha256sum TinCan-v2.apk
 - Multi-server SSH manager with durable background execution (Conch).
 - Zero-context-loss switching across OAuth, BYOK, and offline GGUF models in one thread.
 - MCP client with HTTP/SSE and stdio transports.
+- Multi-agent subagent profiles (up to 3 parallel workers with independent models, context isolation, and attachment sharing).
 - `skills.sh` manager with pinned versions and integrity checks.
 - Plan, Build, and Pro modes; two-tier memory; cron tasks and loops.
 - Interactive artifacts: HTML/CSS/JS dashboards, diagrams, and calculators in chat.
