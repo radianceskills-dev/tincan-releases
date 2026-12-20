@@ -14,11 +14,11 @@
 **TinCan turns an Android phone or tablet into a self-contained AI engineering workbench.** It pairs a real on-device Alpine Linux sandbox and multi-server SSH with MCP tools, reusable skills, offline GGUF models, and zero-context-loss switching across cloud OAuth and bring-your-own-key providers — free, ad-free, and local-first.
 
 <p align="center">
-  <a href="https://github.com/radianceskills-dev/tincan-releases/releases/download/v2.26.2/TinCan-v2.apk"><img alt="Download TinCan APK" src="https://img.shields.io/badge/Download_APK-2.26.2-d3f58a?style=for-the-badge&logo=android&logoColor=17210c&labelColor=191c22" height="34"></a>
+  <a href="https://github.com/radianceskills-dev/tincan-releases/releases/download/v2.30.0/TinCan-v2.apk"><img alt="Download TinCan APK" src="https://img.shields.io/badge/Download_APK-2.30.0-d3f58a?style=for-the-badge&logo=android&logoColor=17210c&labelColor=191c22" height="34"></a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/radianceskills-dev/tincan-releases/releases/download/v2.26.2/TinCan-v2-Android-APK.zip">ZIP archive</a> ·
+  <a href="https://github.com/radianceskills-dev/tincan-releases/releases/download/v2.30.0/TinCan-v2-Android-APK.zip">ZIP archive</a> ·
   <a href="https://github.com/radianceskills-dev/tincan-releases/releases">All releases</a> ·
   <a href="https://tincan.rdskills-lab.com/">Website</a> ·
   <a href="https://tincan.rdskills-lab.com/experience/">Interactive tour</a>
@@ -28,11 +28,12 @@
 
 | Can label | |
 | :-- | :-- |
-| **Version** | 2.26.2 |
-| **Build** | 93 · `com.shunmin.tincan` |
-| **Net weight** | APK 60.0 MB · ZIP 57.5 MB |
+| **Version** | 2.30.0 |
+| **Build** | 101 · `com.shunmin.tincan` |
+| **Net weight** | APK 147.1 MB · ZIP 144.4 MB |
 | **Requires** | Android 7.0+ (API 24) · ARM64 (`arm64-v8a`) |
-| **Seal (SHA-256)** | `1e3934ca…8968560f` · full checksums below |
+| **Bundles** | Offline OCR models (80+ languages, text & math) |
+| **Seal (SHA-256)** | `8a6dd92c…dff00a71b` · full checksums below |
 
 ## What’s Inside
 
@@ -43,6 +44,7 @@
 | 🧠 **Models & routing** | Offline GGUF inference (llama.cpp) and seamless switching across ChatGPT/OpenAI, Antigravity, Puter, OpenRouter OAuth and custom BYOK keys — in the same thread, no context loss. |
 | 🔌 **MCP & skills** | Model Context Protocol servers (HTTP/SSE and stdio) and installable, pinnable `skills.sh` workflows. |
 | 🎛️ **Modes & memory** | Plan (read-only), Build, and Pro multi-pass reasoning; two-tier persistent memory and full-text past-conversation search. |
+| 📄 **Offline OCR & cutout** | Bundled offline OCR for text & math in 80+ languages (images & scanned PDFs), plus on-device background removal (Solid, Natural, Auto, Compare & ML Kit Object). |
 | 🎙️ **Multimodal** | On-device Whisper speech-to-text, system/AI text-to-speech, PDF page-range inspection, and video frame slicing. |
 | ⏱️ **Automation** | Cron background tasks, in-chat execution loops, and interactive HTML/JS artifacts rendered right in chat. |
 
@@ -51,7 +53,7 @@
 
 <br>
 
-1. Download [`TinCan-v2.apk`](https://github.com/radianceskills-dev/tincan-releases/releases/download/v2.26.2/TinCan-v2.apk), or the [ZIP archive](https://github.com/radianceskills-dev/tincan-releases/releases/download/v2.26.2/TinCan-v2-Android-APK.zip) and extract `TinCan-v2.apk`.
+1. Download [`TinCan-v2.apk`](https://github.com/radianceskills-dev/tincan-releases/releases/download/v2.30.0/TinCan-v2.apk), or the [ZIP archive](https://github.com/radianceskills-dev/tincan-releases/releases/download/v2.30.0/TinCan-v2-Android-APK.zip) and extract `TinCan-v2.apk`.
 2. Tap the APK. If prompted, allow installs from your browser or file manager (**Install unknown apps**).
 3. Open TinCan and pick a provider: sign in with OAuth, paste a BYOK key, or load a local GGUF model.
 
@@ -64,13 +66,13 @@
 <br>
 
 ```text
-Version:  2.26.2 (versionCode 93)
+Version:  2.30.0 (versionCode 101)
 Package:  com.shunmin.tincan
-APK:      TinCan-v2.apk (60,044,789 bytes)
-SHA-256:  1e3934cad806853b51bb193b80c13bd78a33482c1a1294d46e64badd8968560f
+APK:      TinCan-v2.apk (147,104,783 bytes)
+SHA-256:  8a6dd92c4e8d7658c7830faaef6d1db474628e96aad2557260c0d1bdff00a71b
 
-ZIP:      TinCan-v2-Android-APK.zip (57,502,989 bytes)
-SHA-256:  c4c3582c4773bdaa299ccadb5b01acf89497c284031b4024f5e2c895ce2c936b
+ZIP:      TinCan-v2-Android-APK.zip (144,395,193 bytes)
+SHA-256:  75c4e0a026b534032c4eecbd21c45c3e0bca1d0440e354c9be182794b74408aa
 ```
 
 ```sh
@@ -89,10 +91,11 @@ sha256sum TinCan-v2.apk
 - Zero-context-loss switching across OAuth, BYOK, and offline GGUF models in one thread.
 - MCP client with HTTP/SSE and stdio transports.
 - Multi-agent subagent profiles (up to 3 parallel workers with independent models, context isolation, and attachment sharing).
-- `skills.sh` manager with pinned versions and integrity checks.
+- `skills.sh` manager with pinned versions, integrity checks, in-chat multi-file skill authoring, review-before-install, and ZIP import/export (no Local Sandbox required).
 - Plan, Build, and Pro modes; two-tier memory; cron tasks and loops.
 - Interactive artifacts: HTML/CSS/JS dashboards, diagrams, and calculators in chat.
 - On-device Whisper STT and system/AI TTS.
+- Bundled offline OCR (80+ languages, images & scanned PDFs, text & math) and background removal (Solid, Natural, Auto, Compare, and ML Kit Object).
 - PDF and image inspection; video frame slicing.
 - Sandbox exports, attachment handling, and backup inclusion.
 - Multilingual UI: English, Arabic (RTL), Urdu (RTL), Hindi, Spanish, French, Chinese.
