@@ -11,7 +11,7 @@
   <img alt="Price: free" src="https://img.shields.io/badge/price-free-303640?style=flat-square" height="20">
 </p>
 
-**TinCan turns an Android phone or tablet into a self-contained AI engineering workbench.** It pairs a real on-device Alpine Linux sandbox and multi-server SSH with MCP tools, reusable skills, offline GGUF models, and zero-context-loss switching across cloud OAuth and bring-your-own-key providers — free, ad-free, and local-first.
+**TinCan is an Android native AI agent app that turns an Android phone or tablet into a self-contained AI engineering workbench.** [What “Android native AI agent app” means — and how TinCan works](https://tincan.rdskills-lab.com/blog/android-native-ai-agent-app/) It pairs a real on-device Alpine Linux sandbox and multi-server SSH with MCP tools, reusable skills, offline GGUF models, and zero-context-loss switching across cloud OAuth and bring-your-own-key providers — free, ad-free, and local-first.
 
 <p align="center">
   <a href="https://github.com/radianceskills-dev/tincan-releases/releases/download/v2.30.0/TinCan-v2.apk"><img alt="Download TinCan APK" src="https://img.shields.io/badge/Download_APK-2.30.0-d3f58a?style=for-the-badge&logo=android&logoColor=17210c&labelColor=191c22" height="34"></a>
