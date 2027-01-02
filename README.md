@@ -113,6 +113,10 @@ sha256sum TinCan-v2.apk
 
 </details>
 
+## License
+
+TinCan is **free, closed-source software** by Radiance Skills Lab. This repository hosts official Android releases, checksums, and issue tracking; the source code is private. See [`LICENSE`](LICENSE) for full terms of use.
+
 ## Links
 
 | | |

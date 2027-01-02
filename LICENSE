@@ -1,0 +1,38 @@
+TinCan End-User Software License
+Copyright (c) 2026-2027 Radiance Skills Lab. All rights reserved.
+
+TinCan is proprietary, closed-source software distributed free of charge.
+This repository (`tincan-releases`) hosts official compiled Android builds
+(APKs), documentation, and issue tracking; the TinCan source code is private.
+
+1. Grant of License
+   Radiance Skills Lab grants you a personal, non-exclusive, non-transferable,
+   royalty-free license to download, install, and use the official TinCan
+   application binaries on compatible Android devices for personal or
+   commercial use.
+
+2. Restrictions
+   Except as expressly permitted by applicable law, you may not:
+   - Redistribute, repackage, mirror, or sell modified or unmodified copies
+     of the TinCan APK or its assets without prior written permission from
+     Radiance Skills Lab (linking directly to official GitHub Releases is
+     welcome);
+   - Reverse engineer, decompile, or disassemble the application, or remove
+     copyright and attribution notices;
+   - Use the TinCan or Radiance Skills Lab name, logo, or branding to imply
+     endorsement of third-party builds or derivative products.
+
+3. Third-Party Components
+   TinCan includes third-party open-source libraries, runtimes, and bundled
+   models, each governed by its own license terms. Nothing in this license
+   restricts rights granted to you under those third-party licenses.
+
+4. No Warranty & Limitation of Liability
+   THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+   IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+   FITNESS FOR A PARTICULAR PURPOSE, AND NONINFRINGEMENT. IN NO EVENT SHALL
+   RADIANCE SKILLS LAB BE LIABLE FOR ANY CLAIM, DAMAGES, OR OTHER LIABILITY
+   ARISING FROM THE USE OF THE SOFTWARE.
+
+Contact: support@rdskills-lab.com
+Website: https://tincan.rdskills-lab.com/
